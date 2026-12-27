@@ -1,6 +1,16 @@
 # BeroAllRadios
 {"categorie":[{"names":"Movie","videos":[
 {
+     "descriptions": "rtcen-lualaba est une radio communautaire depuis kolwezi au lualaba en Republique Democratique du Congo. Pour tout contact : rtcen10@gmail.com",
+          "source": [
+            "https://radiostation.berosat.live/listen/rtcen-lualaba/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/thumb/NDZfMTAzMDA1OTI4X0k2cnBC",
+          "titles": "RTCEN-LUALABA"
+},
+
+{
      "descriptions": "Étoile du berger Télévision (EDB FM), est une chaîne privée généraliste d'information, de formation et de divertissement.
 Nous émettons depuis la ville de Matadi en République Démocratique du Congo. EDB TV, la chaine qui vous informe, EDB TV, la  chaine qui vous éclaire, EDBTV, la chaine qui vous détend",
           "source": [
@@ -47,18 +57,6 @@ Nous émettons depuis la ville de Matadi en République Démocratique du Congo. 
           "subtitles": "All Channels",
           "thumbs": "https://od.lk/s/M18zMjk4MzY4MjBf/logoradio.jpg",
           "titles": "RADIO RESOULU"
-},
-
-{
-     "descriptions": "RADIO TÉLÉVISION COMMUNAUTAIRE DE MBANZA-NGUNGU.
-102.6 FM
-Avenue de la poste N° 1 Q. Noki réf. Ex hôtel cosmopolite ville de Mbanza-Ngungu/Kongo-Central. Pour tout contact : rtcmb05@gmail.com ou encore kaddykadiwaku@gmail.com",
-          "source": [
-            "https://radiostation.berosat.live/listen/rtcmb_fm/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/thumb/NzNfMTQwNzM2MDk5X2dZTTRG",
-          "titles": "RTCMB"
 },
 
 {
@@ -343,14 +341,13 @@ E mail : rigomalko2@gmail.com",
 {"descriptions":"Vision Media FM est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant n RDC avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre.","source":["http://dione.shoutca.st:8810/index"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODQ3NDE3NjFf/visionMedia.jpg","titles":"VISION MEDIA FM"},
 
 {
-     "descriptions": "Étoile du berger Télévision (EDB FM), est une chaîne privée généraliste d'information, de formation et de divertissement.
-Nous émettons depuis la ville de Matadi en République Démocratique du Congo. EDB TV, la chaine qui vous informe, EDB TV, la  chaine qui vous éclaire, EDBTV, la chaine qui vous détend",
+     "descriptions": "rtcen-lualaba est une radio communautaire depuis kolwezi au lualaba en Republique Democratique du Congo. Pour tout contact : rtcen10@gmail.com",
           "source": [
-            "https://radiostation.berosat.live/listen/edb-fm/radio.mp3"
+            "https://radiostation.berosat.live/listen/rtcen-lualaba/radio.mp3"
           ],
           "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTMwMzcwMDRf/Edbradio.jpg",
-          "titles": "EDB FM"
+          "thumbs": "https://od.lk/thumb/NDZfMTAzMDA1OTI4X0k2cnBC",
+          "titles": "RTCEN-LUALABA"
         }
       ]
     }

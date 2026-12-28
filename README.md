@@ -22,44 +22,6 @@ Nous émettons depuis la ville de Matadi en République Démocratique du Congo. 
 },
 
 {
-     "descriptions": "Éveil MédiasRadio est une radio en ligne portée par Éveil Médias et Développement (EMD ASBL), une organisation engagée dans la promotion de l’information fiable, de l’éducation, de la culture, de la citoyenneté et du développement communautaire. Basée à Kimpese, dans le territoire de Songololo, province du Kongo Central, en République démocratique du Congo, Éveil MédiasRadio a pour vocation de proposer une information de proximité, tout en offrant une ouverture sur les enjeux nationaux et internationaux. La radio donne la parole aux jeunes, aux acteurs communautaires, aux entrepreneurs, aux professionnels, aux artistes et aux différentes composantes de la société. À travers ses émissions d’information, de débats, d’éducation, de culture, de sensibilisation et de divertissement, Éveil MédiasRadio ambitionne de contribuer à l’éveil des consciences, au renforcement de la citoyenneté et à la valorisation des initiatives locales. Slogan : « L’information qui éveille, la voix qui rassemble. » Téléphone : + 243894060975 nsinguluroger@gmail.com",
-          "source": [
-            "https://radiostation.berosat.live/listen/emd-radio/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/thumb/NzNfMTQwNzUwNTM4X0xXZDV1",
-          "titles": "EMD RADIO"
-},
-
-{
-     "descriptions": "Kultura fm est la première radio generaliste de la ville de Kinshasa en République Démocratique du Congo",
-          "source": [
-            "https://kulturafm.ice.infomaniak.ch/kulturafm-128.aac"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTI5OTc5ODhf/kultura.jpg",
-          "titles": "KURTURA FM"
-},
-{
-     "descriptions": "La Fréquence de pro par le Pro, Nous sommes Une Radio d'information dans la province du lualaba nous Emettons a partir de fungurume",
-          "source": [
-            "https://radiostation.berosat.live/listen/pro_fm_rdc/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDNfNDcxNjY1NzZf/Profmrdc.jpg",
-          "titles": "PRO FM RDC"
-},
-{
-     "descriptions": "Radio Rasoulu est la première radio islamique dans la ville de matadi en République Démocratique du Congo",
-          "source": [
-            "https://radiostation.berosat.live/listen/radio_rasoulu/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/M18zMjk4MzY4MjBf/logoradio.jpg",
-          "titles": "RADIO RESOULU"
-},
-
-{
      "descriptions": "Radio Bangu de Kwilungongo, Lancée depuis le 30 juin 2004, Radio Bangu (qui tire son nom du Mont Cristal appelé Bangu)   est une radio communautaire à format généraliste qui a pour mission de promouvoir le développement social participatif et intégral de toute la communauté se trouvant dans son bassin d’écoute par les émissions sur le développement, la culture de la paix, les informations de proximité et le divertissement. 
 Elle est au service de toutes les couches sociales sans discrimination aucune. Elle est l’outil d’expression, d’éducation, d’information et de divertissement des communautés de base. 
 Son Géniteur  et  Directeur est Monsieur  Rigobert Malalako, Ingénieur Technicien   en Electronique, Journaliste formateur   en production animation radiophonique et actuellement Secrétaire Exécutif National de la FRPC.  
@@ -74,24 +36,24 @@ E mail : rigomalko2@gmail.com",
           "titles": "RADIO BANGU"
 },
 
+{
+     "descriptions": "Kultura fm est la première radio generaliste de la ville de Kinshasa en République Démocratique du Congo",
+          "source": [
+            "https://kulturafm.ice.infomaniak.ch/kulturafm-128.aac"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDZfOTI5OTc5ODhf/kultura.jpg",
+          "titles": "KURTURA FM"
+},
 
 {
-     "descriptions": "Central Voice Radio is Zambia's premier 24/7 radio station, bringing you the latest news, current affairs, and community stories. Tune in for engaging talk shows, gospel music, and uplifting content that inspires and informs.",
+     "descriptions": "Afrivoice FM Nous sommes Une Radio d'information",
           "source": [
-            "http://radiostation.berosat.live/listen/centralvoice_radio/radio.mp3"
+            "https://radiohost.ifastekpanel.com/listen/afrivoice/live"
           ],
           "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTE0MDY5ODNf/centralvoicefm.jpg",
-          "titles": "CENTRAL-V FM"
-},
-{
-     "descriptions": "RADIO OCEAN est l'une des stations de musique les plus populaires. Station diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.",
-          "source": [
-            "http://radiostation.berosat.live/listen/radio_bero/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTE0MjI4NDlf/oceantele.jpg",
-          "titles": "RADIO OCEAN"
+          "thumbs": "https://od.lk/thumb/NDZfMTAzMTMxNDk1X2swdGdz",
+          "titles": "AFRIVOICE FM"
 },
 
 {
@@ -126,33 +88,53 @@ E mail : rigomalko2@gmail.com",
 
 {"descriptions":"Grand Media FM est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant a Kolwezi (RDC) avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre.","source":["https://sam-lbfdbroadcast.radioca.st/;"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODIwMTQwOTNf/grandMediaFM.jpg","titles":"GRAND MEDIA FM"},
 
-{"descriptions":"Radio de la Femme, est une Chaîne généraliste chrétienne qui diffuse que des predications, des informations, musiques, magazine et autres chritienne....","source":["https://stream.berosat.live:8158/stream"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfOTEzNzg4MTVf/rtvfemme.png","titles":"RADIO FEMME"},
-
 {"descriptions":"Radio Voxkongo.cd est une plateforme novatrice de diffusion en ligne, établie au cœur de l'Afrique centrale, dans la ville de Lubumbashi en République Démocratique du Congo. Elle s'engage à promouvoir la culture, le sport et les enjeux politiques mondiaux. En tant que porte-parole de la région, Radio Voxkongo s'emploie à créer des liens entre les communautés en partageant des récits, des analyses et des perspectives uniques.","source":["https://stream.zeno.fm/e8y0p5vgmijvv.mp3"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODQzMTM2MzZf/radioVoxkongo.jpg","titles":"VOXKONGO FM"},
 
 {"descriptions":"Radio Baraka est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant depuis Likasi (RDC) avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre.","source":["https://stream.zeno.fm/byat2g7sixwvv"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODUyODAwMTNf/barakaradio.jpg","titles":"RADIO BARAKA"},
 
 {"descriptions":"Bero FM est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant a Kinshasa (RDC) avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre. Veuillez nous contacter : congomonpays243@gmail.com","source":["https://stream.zeno.fm/eyuiqh60p1qtv.mp3"],"subtitles":"All Radios","thumbs":"https://od.lk/s/M18yOTE5NzA3ODRf/radiobero.png","titles":"BERO FM"},
 
-{"descriptions":"Radio EVI est une de radio de la RDCongo, radio en evenementiel qui propose une programmation variée pour toute la famille. Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques. EVI TV vous offre une expérience télévisuelle unique et divertissante. Restez connectés avec l'actualité et profitez de moment de détente en regardant EVI TV. Pour tout contact : evitvrdc5@gmail.com","source":["https://stream.zeno.fm/bgblkbhq4kjuv.mp3"],"subtitles":"All Channels","thumbs":"https://od.lk/s/NDZfNjI3MjQyNzZf/Eviradio.jpg","titles":"RADIO EVI"},
+
+{
+     "descriptions": "La Fréquence de pro par le Pro, Nous sommes Une Radio d'information dans la province du lualaba nous Emettons a partir de fungurume",
+          "source": [
+            "https://radiostation.berosat.live/listen/pro_fm_rdc/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDNfNDcxNjY1NzZf/Profmrdc.jpg",
+          "titles": "PRO FM RDC"
+},
+{
+     "descriptions": "Radio Rasoulu est la première radio islamique dans la ville de matadi en République Démocratique du Congo",
+          "source": [
+            "https://radiostation.berosat.live/listen/radio_rasoulu/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/M18zMjk4MzY4MjBf/logoradio.jpg",
+          "titles": "RADIO RESOULU"
+},
+{
+     "descriptions": "Éveil MédiasRadio est une radio en ligne portée par Éveil Médias et Développement (EMD ASBL), une organisation engagée dans la promotion de l’information fiable, de l’éducation, de la culture, de la citoyenneté et du développement communautaire. Basée à Kimpese, dans le territoire de Songololo, province du Kongo Central, en République démocratique du Congo, Éveil MédiasRadio a pour vocation de proposer une information de proximité, tout en offrant une ouverture sur les enjeux nationaux et internationaux. La radio donne la parole aux jeunes, aux acteurs communautaires, aux entrepreneurs, aux professionnels, aux artistes et aux différentes composantes de la société. À travers ses émissions d’information, de débats, d’éducation, de culture, de sensibilisation et de divertissement, Éveil MédiasRadio ambitionne de contribuer à l’éveil des consciences, au renforcement de la citoyenneté et à la valorisation des initiatives locales. Slogan : « L’information qui éveille, la voix qui rassemble. » Téléphone : + 243894060975 nsinguluroger@gmail.com",
+          "source": [
+            "https://radiostation.berosat.live/listen/emd-radio/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/thumb/NzNfMTQwNzUwNTM4X0xXZDV1",
+          "titles": "EMD RADIO"
+},
+{
+     "descriptions": "RADIO OCEAN est l'une des stations de musique les plus populaires. Station diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.",
+          "source": [
+            "http://radiostation.berosat.live/listen/radio_bero/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDZfOTE0MjI4NDlf/oceantele.jpg",
+          "titles": "RADIO OCEAN"
+},
 
 {"descriptions":"UDPS RADIO est l'une des stations de musique les plus populaires. Station UDPS RADIO diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. UDPS RADIO exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.","source":["http://37.59.42.207:9194/"],"subtitles":"All Radios","thumbs":"https://od.lk/s/M18yODY1NzM5Mzlf/udps.png","titles":"UDPS FM"},
 
 {"descriptions":"Radio RTNC est une l'une des radios de la Republique Democratique du Congo, Emettant a kinshasa avec des programme en diversites","source":["https://radio8.pro-fhi.net/live/rtnc"],"subtitles":"By Channel","thumbs":"https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png","titles":"RTNC 1 FM"},
-
-{"descriptions":"Radio Egg Pro fm est une station indépendante pour la génération en ligne, connectant ceux qui ont déjà un lien fort avec le Congo.","source":["http://dione.shoutca.st:8359/index?fbclid=IwZXh0bgNhZW0CMTEAAR0Jgic_SR2u947hJOlQy9fziQVjgGsGBXFqDXGzvtwV5BElDNT2oCS9HXs_aem_ZmFrZWR1bW15MTZieXRlcw"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODgwNjAxODZf/eggFM.jpg","titles":"RADIO EGG PRO FM"},
-
-{"descriptions":"EMB-Mission FM est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant a Kinshasa (RDC)","source":["https://stream.zeno.fm/3rbd2vdzpqlvv.mp3"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODA3NDk2MzBf/embtv.jpg","titles":"EMB-MISSION"},
-
-{
-     "descriptions": "Sarah télévision, est une chaîne généraliste émettant en République Démocratique du Congo, Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques.",
-          "source": [
-            "https://stream.berosat.live:19360/sarah-tv/sarah-tv.m3u8"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfODk2NzQ0ODNf/sarahtv.jpg",
-          "titles": "RTV SARAH"
-},
 
 {
      "descriptions": "NURU radio c’est une chaîne religieuse émettant depuis la République démocratique du Congo 🇨🇩 dans la province du haut katanga tout précisément dans la ville de LIKASI NOTRE fréquence radio 90.5 Fm , 525.25 MHz à la télévision",

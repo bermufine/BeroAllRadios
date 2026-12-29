@@ -11,17 +11,6 @@
 },
 
 {
-     "descriptions": "Étoile du berger Télévision (EDB FM), est une chaîne privée généraliste d'information, de formation et de divertissement.
-Nous émettons depuis la ville de Matadi en République Démocratique du Congo. EDB TV, la chaine qui vous informe, EDB TV, la  chaine qui vous éclaire, EDBTV, la chaine qui vous détend",
-          "source": [
-            "https://radiostation.berosat.live/listen/edb-fm/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTMwMzcwMDRf/Edbradio.jpg",
-          "titles": "EDB FM"
-},
-
-{
      "descriptions": "Radio Bangu de Kwilungongo, Lancée depuis le 30 juin 2004, Radio Bangu (qui tire son nom du Mont Cristal appelé Bangu)   est une radio communautaire à format généraliste qui a pour mission de promouvoir le développement social participatif et intégral de toute la communauté se trouvant dans son bassin d’écoute par les émissions sur le développement, la culture de la paix, les informations de proximité et le divertissement. 
 Elle est au service de toutes les couches sociales sans discrimination aucune. Elle est l’outil d’expression, d’éducation, d’information et de divertissement des communautés de base. 
 Son Géniteur  et  Directeur est Monsieur  Rigobert Malalako, Ingénieur Technicien   en Electronique, Journaliste formateur   en production animation radiophonique et actuellement Secrétaire Exécutif National de la FRPC.  
@@ -103,48 +92,6 @@ E mail : rigomalko2@gmail.com",
 {"descriptions":"Radio Baraka est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant depuis Likasi (RDC) avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre.","source":["https://stream.zeno.fm/byat2g7sixwvv"],"subtitles":"All Radios","thumbs":"https://od.lk/s/NDZfODUyODAwMTNf/barakaradio.jpg","titles":"RADIO BARAKA"},
 
 {"descriptions":"Bero FM est l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant a Kinshasa (RDC) avec la diversite sans stop de la Musique Rumba, Ndombolo, Gospel, Prédications et autres... Sans oublier des Emissions special de tout genre. Veuillez nous contacter : congomonpays243@gmail.com","source":["https://stream.zeno.fm/eyuiqh60p1qtv.mp3"],"subtitles":"All Radios","thumbs":"https://od.lk/s/M18yOTE5NzA3ODRf/radiobero.png","titles":"BERO FM"},
-
-
-{
-     "descriptions": "La Fréquence de pro par le Pro, Nous sommes Une Radio d'information dans la province du lualaba nous Emettons a partir de fungurume",
-          "source": [
-            "https://radiostation.berosat.live/listen/pro_fm_rdc/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDNfNDcxNjY1NzZf/Profmrdc.jpg",
-          "titles": "PRO FM RDC"
-},
-{
-     "descriptions": "Radio Rasoulu est la première radio islamique dans la ville de matadi en République Démocratique du Congo",
-          "source": [
-            "https://radiostation.berosat.live/listen/radio_rasoulu/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/M18zMjk4MzY4MjBf/logoradio.jpg",
-          "titles": "RADIO RESOULU"
-},
-{
-     "descriptions": "Éveil MédiasRadio est une radio en ligne portée par Éveil Médias et Développement (EMD ASBL), une organisation engagée dans la promotion de l’information fiable, de l’éducation, de la culture, de la citoyenneté et du développement communautaire. Basée à Kimpese, dans le territoire de Songololo, province du Kongo Central, en République démocratique du Congo, Éveil MédiasRadio a pour vocation de proposer une information de proximité, tout en offrant une ouverture sur les enjeux nationaux et internationaux. La radio donne la parole aux jeunes, aux acteurs communautaires, aux entrepreneurs, aux professionnels, aux artistes et aux différentes composantes de la société. À travers ses émissions d’information, de débats, d’éducation, de culture, de sensibilisation et de divertissement, Éveil MédiasRadio ambitionne de contribuer à l’éveil des consciences, au renforcement de la citoyenneté et à la valorisation des initiatives locales. Slogan : « L’information qui éveille, la voix qui rassemble. » Téléphone : + 243894060975 nsinguluroger@gmail.com",
-          "source": [
-            "https://radiostation.berosat.live/listen/emd-radio/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/thumb/NzNfMTQwNzUwNTM4X0xXZDV1",
-          "titles": "EMD RADIO"
-},
-{
-     "descriptions": "RADIO OCEAN est l'une des stations de musique les plus populaires. Station diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.",
-          "source": [
-            "http://radiostation.berosat.live/listen/radio_bero/radio.mp3"
-          ],
-          "subtitles": "All Channels",
-          "thumbs": "https://od.lk/s/NDZfOTE0MjI4NDlf/oceantele.jpg",
-          "titles": "RADIO OCEAN"
-},
-
-{"descriptions":"UDPS RADIO est l'une des stations de musique les plus populaires. Station UDPS RADIO diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. UDPS RADIO exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.","source":["http://37.59.42.207:9194/"],"subtitles":"All Radios","thumbs":"https://od.lk/s/M18yODY1NzM5Mzlf/udps.png","titles":"UDPS FM"},
-
-{"descriptions":"Radio RTNC est une l'une des radios de la Republique Democratique du Congo, Emettant a kinshasa avec des programme en diversites","source":["https://radio8.pro-fhi.net/live/rtnc"],"subtitles":"By Channel","thumbs":"https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png","titles":"RTNC 1 FM"},
 
 {
      "descriptions": "NURU radio c’est une chaîne religieuse émettant depuis la République démocratique du Congo 🇨🇩 dans la province du haut katanga tout précisément dans la ville de LIKASI NOTRE fréquence radio 90.5 Fm , 525.25 MHz à la télévision",
@@ -349,6 +296,62 @@ E mail : rigomalko2@gmail.com",
 
 
 
+
+
+
+
+
+
+{
+     "descriptions": "La Fréquence de pro par le Pro, Nous sommes Une Radio d'information dans la province du lualaba nous Emettons a partir de fungurume",
+          "source": [
+            "https://radiostation.berosat.live/listen/pro_fm_rdc/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDNfNDcxNjY1NzZf/Profmrdc.jpg",
+          "titles": "PRO FM RDC"
+},
+{
+     "descriptions": "Étoile du berger Télévision (EDB FM), est une chaîne privée généraliste d'information, de formation et de divertissement.
+Nous émettons depuis la ville de Matadi en République Démocratique du Congo. EDB TV, la chaine qui vous informe, EDB TV, la  chaine qui vous éclaire, EDBTV, la chaine qui vous détend",
+          "source": [
+            "https://radiostation.berosat.live/listen/edb-fm/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDZfOTMwMzcwMDRf/Edbradio.jpg",
+          "titles": "EDB FM"
+},
+{
+     "descriptions": "Radio Rasoulu est la première radio islamique dans la ville de matadi en République Démocratique du Congo",
+          "source": [
+            "https://radiostation.berosat.live/listen/radio_rasoulu/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/M18zMjk4MzY4MjBf/logoradio.jpg",
+          "titles": "RADIO RESOULU"
+},
+{
+     "descriptions": "Éveil MédiasRadio est une radio en ligne portée par Éveil Médias et Développement (EMD ASBL), une organisation engagée dans la promotion de l’information fiable, de l’éducation, de la culture, de la citoyenneté et du développement communautaire. Basée à Kimpese, dans le territoire de Songololo, province du Kongo Central, en République démocratique du Congo, Éveil MédiasRadio a pour vocation de proposer une information de proximité, tout en offrant une ouverture sur les enjeux nationaux et internationaux. La radio donne la parole aux jeunes, aux acteurs communautaires, aux entrepreneurs, aux professionnels, aux artistes et aux différentes composantes de la société. À travers ses émissions d’information, de débats, d’éducation, de culture, de sensibilisation et de divertissement, Éveil MédiasRadio ambitionne de contribuer à l’éveil des consciences, au renforcement de la citoyenneté et à la valorisation des initiatives locales. Slogan : « L’information qui éveille, la voix qui rassemble. » Téléphone : + 243894060975 nsinguluroger@gmail.com",
+          "source": [
+            "https://radiostation.berosat.live/listen/emd-radio/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/thumb/NzNfMTQwNzUwNTM4X0xXZDV1",
+          "titles": "EMD RADIO"
+},
+{
+     "descriptions": "RADIO OCEAN est l'une des stations de musique les plus populaires. Station diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.",
+          "source": [
+            "http://radiostation.berosat.live/listen/radio_bero/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDZfOTE0MjI4NDlf/oceantele.jpg",
+          "titles": "RADIO OCEAN"
+},
+
+{"descriptions":"UDPS RADIO est l'une des stations de musique les plus populaires. Station UDPS RADIO diffusant de la musique et des programmes à la fois dans l'air et en ligne. À l'origine, il s'agit d'une chaîne de radio pop, d'actualités et de discussion diffusée 24 heures sur 24 en ligne. UDPS RADIO exploite également divers programmes musicaux de manière cohérente pour les personnes de tous âges.","source":["http://37.59.42.207:9194/"],"subtitles":"All Radios","thumbs":"https://od.lk/s/M18yODY1NzM5Mzlf/udps.png","titles":"UDPS FM"},
+
+{"descriptions":"Radio RTNC est une l'une des radios de la Republique Democratique du Congo, Emettant a kinshasa avec des programme en diversites","source":["https://radio8.pro-fhi.net/live/rtnc"],"subtitles":"By Channel","thumbs":"https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png","titles":"RTNC 1 FM"},
 {
      "descriptions": "Cemitel FMest l'une des radios de la Republique Democratique du Congo Generaliste qui Emettant a Kinshasa (RDC).",
           "source": [

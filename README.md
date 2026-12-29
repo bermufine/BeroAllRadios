@@ -37,6 +37,16 @@ E mail : rigomalko2@gmail.com",
 },
 
 {
+     "descriptions": "Eloko Star FM, Nous sommes une radio qui accompagne la Rumba et nous emettons depuis la République démocratique du Congoe de la ville de Kinshasa en République Démocratique du Congo",
+          "source": [
+            "https://radiostation.berosat.live/listen/eloko-star_fm/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/s/NDZfOTE2NjkwODVf/ElokostarTV.jpg",
+          "titles": "ELOKO-STAR FM"
+},
+
+{
      "descriptions": "Kultura fm est la première radio generaliste de la ville de Kinshasa en République Démocratique du Congo",
           "source": [
             "https://kulturafm.ice.infomaniak.ch/kulturafm-128.aac"

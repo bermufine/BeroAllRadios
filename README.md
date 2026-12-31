@@ -36,6 +36,16 @@ E mail : rigomalko2@gmail.com",
 },
 
 {
+     "descriptions": "Gplus radio c’est une chaîne religieuse émettant depuis la République démocratique du Congo 🇨🇩 dans la de kinshasa",
+          "source": [
+            "https://radiostation.berosat.live/listen/gplus-radio/radio.mp3"
+          ],
+          "subtitles": "All Channels",
+          "thumbs": "https://od.lk/thumb/NDZfOTE0MjEzMjhfc3E4Umo",
+          "titles": "GPLUS RADIO"
+},
+
+{
      "descriptions": "Kultura fm est la première radio generaliste de la ville de Kinshasa en République Démocratique du Congo",
           "source": [
             "https://kulturafm.ice.infomaniak.ch/kulturafm-128.aac"
